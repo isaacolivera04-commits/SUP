@@ -1,0 +1,17 @@
+public class main {
+    
+}
+public class Teste {
+    public static void main(String[] args) {
+        ConexaoBD.getConnection();
+    }
+
+
+    public Teste() {
+    }
+
+    @Override
+    public String toString() {
+        return "Teste []";
+    }
+}
